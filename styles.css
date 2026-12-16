@@ -1,0 +1,83 @@
+* {box-sizing:border-box}
+html {color-scheme:dark; scroll-behavior:smooth}
+body {margin:0; background:#070c1c; color:#f7f9ff; font:16px/1.6 "Segoe UI",Arial,sans-serif}
+.wrap {width:min(1180px,90%); margin:auto}
+a {color:inherit; text-decoration:none}
+a:hover {color:#b4caff}
+:focus-visible {outline:3px solid #65e2ff; outline-offset:4px}
+.skip {position:absolute; left:1rem; top:-100px; padding:10px; background:#152456; z-index:2}
+.skip:focus {top:1rem}
+header {border-bottom:1px solid #202841}
+.bar,.brand,nav,.actions,.button,.badge,.tags {display:flex; align-items:center}
+.bar {justify-content:space-between; min-height:84px; font-size:15px; color:#c6cfe7}
+.brand {font-size:23px; font-weight:750; letter-spacing:2px; color:white; gap:7px}
+.brand span,.label,b {color:#90afff}
+nav {gap:clamp(20px,3vw,48px)}
+nav a,footer a {padding:10px 0}
+.button {display:inline-flex; justify-content:center; border:1px solid #394365; background:#111932; color:white; border-radius:11px; padding:14px 24px; gap:10px; font-size:16px; font-weight:600; transition:transform .2s,border-color .2s}
+.small {font-size:14px; padding:10px 17px}
+.primary {background:linear-gradient(110deg,#2659e7,#713ce2); border-color:#737eff; box-shadow:0 6px 32px #443cff40}
+.button:hover {transform:translateY(-3px); border-color:#bbcfff; color:white}
+.button svg,article svg,.line {width:20px; height:20px; fill:none; stroke:currentColor; stroke-width:1.8; stroke-linecap:round; stroke-linejoin:round}
+.up {transform:rotate(-45deg)}
+.hero {overflow:hidden; position:relative; background:radial-gradient(ellipse at 82% 55%,#28185999,transparent 46%),radial-gradient(circle at 60% 40%,#10276688,transparent 49%); border-bottom:1px solid #232c48}
+.hero:before {content:""; position:absolute; inset:0; background-image:linear-gradient(#98bcff10 1px,transparent 1px),linear-gradient(90deg,#98bcff10 1px,transparent 1px); background-size:56px 56px; mask-image:radial-gradient(ellipse at 75% 50%,black,transparent 68%)}
+.split {position:relative; display:grid; grid-template-columns:51% 49%; align-items:center; padding:44px 0}
+.intro {padding:28px 0; z-index:1}
+.badge {display:inline-flex; gap:10px; border:1px solid #344478; padding:5px 14px; background:#12214a88; color:#bcd1ff; font-weight:600; font-size:14px; border-radius:40px}
+.badge:before {content:""; width:8px; height:8px; border-radius:50%; background:#73aaff; box-shadow:0 0 11px #508bff}
+h1,h2,h3 {line-height:1.1; margin:0; letter-spacing:-.04em}
+h1 {font-size:clamp(48px,6.65vw,88px); margin:24px 0; letter-spacing:-.055em; line-height:1.04}
+h1 span,strong {background:linear-gradient(110deg,#66baff,#8186ff 55%,#bc83ff); background-clip:text; color:transparent}
+p,ol {color:#b2bfd9; margin:14px 0 0}
+.intro p {font-size:clamp(18px,1.55vw,21px); max-width:515px}
+.actions {gap:14px; margin-top:34px}
+.art {width:106%; margin-left:-3%; animation:float 7s ease-in-out infinite}
+@keyframes float {50% {transform:translateY(-8px)}}
+section {padding:84px 0}
+.label,b {font-size:13px; font-weight:700; letter-spacing:.15em; text-transform:uppercase}
+h2 {font-size:clamp(32px,3.4vw,48px); margin-top:12px}
+h3 {font-size:21px; letter-spacing:-.025em; color:white; line-height:1.35}
+.cards,.duo,ol {display:grid; gap:18px}
+.cards {grid-template-columns:repeat(4,1fr); margin-top:36px}
+article,#partners {border:1px solid #293453; border-radius:20px; padding:27px; background:linear-gradient(135deg,#141f3b,#0d1328)}
+article svg {width:48px; height:48px; padding:11px; background:#233e773f; color:#83beff; border:1px solid #345088; border-radius:14px; margin-bottom:16px}
+article:nth-child(even) svg {color:#bf9dff; background:#39217055; border-color:#503d87}
+#engineering {background:#0b1124}
+.duo {grid-template-columns:1fr 1fr; gap:9%; align-items:center}
+.tags,ol {list-style:none; padding:0}
+.tags {flex-wrap:wrap; gap:10px; margin:24px 0 0}
+.tags li {padding:5px 12px; border:1px solid #39496f; border-radius:9px}
+strong {display:inline-block; font-size:48px; margin-right:6px; letter-spacing:-.04em}
+ol {grid-template-columns:repeat(3,1fr); gap:5%; margin-top:40px}
+ol li {border-top:2px solid #49589b; padding-top:20px}
+ol h3 {margin:10px 0}
+#partners {text-align:center; padding:60px 6%; background:radial-gradient(ellipse at top,#25215c,#0f1830)}
+#partners p {max-width:680px; margin:20px auto 28px}
+footer.bar {margin:35px auto; font-size:14px}
+@media(max-width:980px){
+  .cards {grid-template-columns:1fr 1fr}
+  .actions .button {padding:12px; font-size:14px}
+}
+@media(max-width:800px){
+  header .bar {flex-wrap:wrap; padding-top:16px}
+  nav {order:3; width:100%; justify-content:space-between; gap:4px; font-size:clamp(12px,3.4vw,15px); margin:8px 0; flex-wrap:wrap}
+  .small {padding:9px; gap:4px; font-size:13px}
+  .brand {font-size:19px; gap:4px}
+  .split,.duo,ol {grid-template-columns:1fr; gap:28px}
+  .split {text-align:center; padding:44px 0 16px; gap:12px}
+  .intro {padding:0}
+  h1 {font-size:clamp(39px,12.5vw,70px)}
+  .intro p {margin:auto; font-size:17px}
+  .actions {justify-content:center; flex-wrap:wrap; gap:10px; margin-top:24px}
+  .art {margin:auto; width:min(100%,460px)}
+  section {padding:54px 0}
+  footer.bar {flex-direction:column; text-align:center}
+}
+@media(max-width:600px){.cards {grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){
+  html {scroll-behavior:auto}
+  .art {animation:none}
+  .button {transition:none}
+}
+@media(forced-colors:active){h1 span,strong {color:CanvasText}}
